@@ -1,0 +1,41 @@
+{
+  "name": "Cucu Unisah, S.Pd.",
+  "title": "Guru SDN 035 Soka Kota Bandung",
+  "headline": "Mengabdi untuk Pendidikan, Merawat Literasi dan Budaya Sunda",
+  "photo": "/assets/profile-photo.jpeg",
+  "about": {
+    "intro": "Tentang Ibu Cucu",
+    "paragraphs": [
+      "Cucu Unisah, S.Pd. adalah seorang guru dedikatif yang telah mengabdikan dirinya di dunia pendidikan dasar, khususnya di SDN 035 Soka, Kota Bandung. Dengan penuh kasih sayang dan ketulusan, beliau mendidik generasi muda tidak hanya dalam ilmu pengetahuan, tetapi juga dalam nilai-nilai karakter dan budaya.",
+      "Sebagai seorang pendidik, Ibu Cucu percaya bahwa pendidikan adalah jembatan untuk mencerdaskan kehidupan bangsa. Semangatnya dalam mengajar menjadikannya sosok yang inspiratif bagi murid-murid dan rekan sesama guru."
+    ]
+  },
+  "achievements": [
+    {
+      "year": "2020",
+      "title": "Penggerak Literasi GLN Gareulis Jawa Barat",
+      "description": "Diakui sebagai penggerak literasi dalam program Gerakan Literasi Nasional (GLN) Gareulis Jawa Barat, sebuah penghargaan atas dedikasi dalam meningkatkan minat baca dan literasi di kalangan siswa dan masyarakat."
+    }
+  ],
+  "expertise": [
+    {
+      "title": "Pelestarian Bahasa & Sastra Sunda",
+      "description": "Mengajarkan materi carpon (carita pondok) dan memberikan panduan maca sajak Sunda untuk melestarikan kesenian dan kebudayaan Sunda di kalangan generasi muda."
+    },
+    {
+      "title": "Penggerak Literasi",
+      "description": "Aktif dalam program Gerakan Literasi Nasional untuk menumbuhkan minat baca dan menulis di kalangan siswa dan komunitas sekolah."
+    },
+    {
+      "title": "Pendidikan Karakter",
+      "description": "Mengintegrasikan nilai-nilai karakter dan budi pekerti dalam pengajaran sehari-hari untuk membentuk generasi yang berakhlak mulia."
+    }
+  ],
+  "social": {
+    "facebook": "#",
+    "instagram": "#"
+  },
+  "footer": {
+    "copyright": "Cucu Unisah, S.Pd."
+  }
+}
